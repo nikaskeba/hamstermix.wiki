@@ -12,5 +12,7 @@ Our first device, Hamster Mix Piano, is open source, and therefore we are provid
 
 
 ## Hamster Mix Help Guides
-[Hamster Mix Piano Key Guide](https://github.com/nickskeba/hamstermix/wiki/Hamster-Mix-Piano-Guide)<br>
+[Hamster Mix Piano Key Guide](https://github.com/nickskeba/hamstermix/wiki/Hamster-Mix-Piano-Guide)<br><br>
+
+## Board Photos
 ![Hamster Mix Piano In-Flight](https://github.com/nickskeba/hamstermix/blob/main/flightphoto.png?raw=true)
