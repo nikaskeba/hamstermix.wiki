@@ -1,5 +1,5 @@
 # Welcome to Hamster Mix
-![Hamster Mix Piano Board](https://github.com/nickskeba/hamstermix/blob/main/hamham.png?raw=true)
+![Hamster Mix Piano Board](https://github.com/nickskeba/hamstermix/blob/main/hamham.png?raw=true)<br>
 Hamster Mix makes portable Bluetooth midi controllers the size of a hamster.  This enables making music in your pocket, on the go, and wire free with any of your favorite music programs.
 
 ## Why Hamster Mix? 
