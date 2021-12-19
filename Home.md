@@ -11,3 +11,6 @@ Our first device, Hamster Mix Piano, is open source, and therefore we are provid
 [Schematics](https://github.com/nickskeba/hamstermix/blob/main/hamsterkeyboard812v3_schem.png)
 
 ![Hamster Mix Piano In-Flight](https://github.com/nickskeba/hamstermix/blob/main/flightphoto.png?raw=true)
+<br>
+## Hamster Mix Help Guides
+[https://github.com/nickskeba/hamstermix/wiki/Hamster-Mix-Piano-Guide](Hamster Mix Piano Guide)
