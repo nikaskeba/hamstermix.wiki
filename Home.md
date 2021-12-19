@@ -8,9 +8,9 @@ After constantly dragging large midi controllers with me when I want to make mus
 ## Open Source Hardware
 Our first device, Hamster Mix Piano, is open source, and therefore we are providing some of the diagrams we used to build it:<br>
 [Wiring Diagram](https://github.com/nickskeba/hamstermix/blob/main/wiring%20diagram.png)<br>
-[Schematics](https://github.com/nickskeba/hamstermix/blob/main/hamsterkeyboard812v3_schem.png)
+[Schematics](https://github.com/nickskeba/hamstermix/blob/main/hamsterkeyboard812v3_schem.png)<br>
 
-<br>
+
 ## Hamster Mix Help Guides
 [Hamster Mix Piano Key Guide](https://github.com/nickskeba/hamstermix/wiki/Hamster-Mix-Piano-Guide)<br>
 ![Hamster Mix Piano In-Flight](https://github.com/nickskeba/hamstermix/blob/main/flightphoto.png?raw=true)
