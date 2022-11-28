@@ -2,15 +2,17 @@ Using Hamster Mix on the go
 
 =iPad / iPhone
 ==Bluetooth Midi Manager for iOS
-===Midmittr.- a free Bluetooth midi manager – This tool makes it easy to connect your Bluetooth midi device such as the hamster mix. https://apps.apple.com/us/app/midimittr/id925495245
+===Midmittr
+a free Bluetooth midi manager – This tool makes it easy to connect your Bluetooth midi device such as the hamster mix. https://apps.apple.com/us/app/midimittr/id925495245
 
 ==Free iOS Synth Options
-===Audokit One - AudioKit Synth One is a free feature-packed synth for your iPad, including 300+ presets created by professional sound designers behind M83, Tycho, and Rihanna"
+===Audokit One
+AudioKit Synth One is a free feature-packed synth for your iPad, including 300+ presets created by professional sound designers behind M83, Tycho, and Rihanna"
 
 Connecting is easy. After launching AudioKit – click on the Midi Device and Hamster Mix should show up.
 
 
-===BandCamp – 
+===BandCamp 
 Mac, iPad, iPhone – Connecting is easy – Just click on settings > advanced > then Bluetooth Midi Devices (see official Apple support)
   
 = Android 
