@@ -1,0 +1,38 @@
+Using Hamster Mix on the go
+
+=iPad / iPhone
+==Bluetooth Midi Manager for iOS
+===Midmittr.- a free Bluetooth midi manager – This tool makes it easy to connect your Bluetooth midi device such as the hamster mix. https://apps.apple.com/us/app/midimittr/id925495245
+
+==Free iOS Synth Options
+===Audokit One - AudioKit Synth One is a free feature-packed synth for your iPad, including 300+ presets created by professional sound designers behind M83, Tycho, and Rihanna"
+
+Connecting is easy. After launching AudioKit – click on the Midi Device and Hamster Mix should show up.
+
+
+===BandCamp – 
+Mac, iPad, iPhone – Connecting is easy – Just click on settings > advanced > then Bluetooth Midi Devices (see official Apple support)
+  
+= Android 
+The traditional way to connect Bluetooth won’t generally work on Android, you’ll need to use a program that works with Midi BLE in order to get the Hamster mix to show up.  One of the following two programs will work:
+
+== Free BLE Midi Connectors
+
+=== Mixi Ble Connect
+After connecting, the BLE device can be used with any app that supports the new Android MIDI feature in M.
+https://play.google.com/store/apps/details?id=com.mobileer.example.midibtlepairing&hl=en_US&gl=US&pli=1
+
+=== Bluetooth Midi Connect - https://play.google.com/store/apps/details?id=bluetooth.midi.connect&hl=en_US&gl=US
+
+== Free Android Options for Synth working with Hamster Mix
+=== Caustic 3 
+- https://play.google.com/store/apps/details?id=com.singlecellsoftware.caustic&hl=en_US&gl=US
+
+
+=== DRC - Polyphonic Synthesizer 
+- https://play.google.com/store/apps/details?id=com.imaginando.drc&hl=en_US&gl=US
+DRC is powerful virtual analog polyphonic synthesizer that recreates the characteristic sound of classic synthesizers like the Roland Jupiter, Yamaha DX7, Moog and many more.
+
+
+ 
+
