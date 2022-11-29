@@ -1,5 +1,4 @@
 Using Hamster Mix on the go
-
 =iPad / iPhone
 ==Bluetooth Midi Manager for iOS
 ===Midmittr
