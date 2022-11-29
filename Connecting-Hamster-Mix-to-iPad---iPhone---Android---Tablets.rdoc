@@ -7,7 +7,7 @@ a free Bluetooth midi manager – This tool makes it easy to connect your Blueto
 
 ==Free iOS Synth Options
 ===Audokit One
-https://audiokitpro.com/wp-content/uploads/2017/11/xHgSL-600x178.png
+https://apps.apple.com/us/app/audiokit-synth-one-synthesizer/id1371050497?ls=1
 AudioKit Synth One is a free feature-packed synth for your iPad, including 300+ presets created by professional sound designers behind M83, Tycho, and Rihanna"
 
 Connecting is easy. After launching AudioKit – click on the Midi Device and Hamster Mix should show up.
