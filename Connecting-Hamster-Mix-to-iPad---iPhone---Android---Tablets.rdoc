@@ -6,15 +6,16 @@ https://apps.apple.com/us/app/midimittr/id925495245
 a free Bluetooth midi manager – This tool makes it easy to connect your Bluetooth midi device such as the hamster mix. 
 
 ==Free iOS Synth Options
-===Audokit One
+===Audiokit One
 https://apps.apple.com/us/app/audiokit-synth-one-synthesizer/id1371050497?ls=1
-AudioKit Synth One is a free feature-packed synth for your iPad, including 300+ presets created by professional sound designers behind M83, Tycho, and Rihanna"
-
-Connecting is easy. After launching AudioKit – click on the Midi Device and Hamster Mix should show up.
+AudioKit Synth One is a free feature-packed synth for your iPad, including 300+ presets created by professional sound designers behind M83, Tycho, and Rihanna" Connecting is easy. After launching AudioKit – click on the Midi Device and Hamster Mix should show up.
+<img width="468" alt="image" src="https://user-images.githubusercontent.com/67114318/204448835-19e58bdd-fde8-465e-8d4f-70b833e5ba68.png">
 
 
 ===BandCamp 
+<img width="429" alt="image" src="https://user-images.githubusercontent.com/67114318/204448963-9d80666e-974a-42a6-9034-2f5f4813b784.png">
 Mac, iPad, iPhone – Connecting is easy – Just click on settings > advanced > then Bluetooth Midi Devices (see official Apple support)
+<img width="435" alt="image" src="https://user-images.githubusercontent.com/67114318/204449028-1687e452-02fb-4a0d-90e3-8133aabc8fea.png">
   
 = Android 
 The traditional way to connect Bluetooth won’t generally work on Android, you’ll need to use a program that works with Midi BLE in order to get the Hamster mix to show up.  One of the following two programs will work:
@@ -31,11 +32,13 @@ https://play.google.com/store/apps/details?id=bluetooth.midi.connect&hl=en_US&gl
 You can connect your keyboard or controller with this app to the Android MIDI Service and later select and use the device with your favorite app, which supports MIDI. MIDI BLE pair, MIDI BTLE pair, Bluetooth LE MIDI.
 
 == Free Android Options for Synth working with Hamster Mix
-=== Caustic 3 
+=== Caustic 3
+![image](https://user-images.githubusercontent.com/67114318/204449065-0aa697ab-698f-41cb-b64d-a67bc707b89c.png)
 https://play.google.com/store/apps/details?id=com.singlecellsoftware.caustic&hl=en_US&gl=US
 
 
-=== DRC - Polyphonic Synthesizer 
+=== DRC - Polyphonic Synthesizer
+![image](https://user-images.githubusercontent.com/67114318/204449329-116bbd40-5e32-4965-87be-4aec1293322d.png)
 https://play.google.com/store/apps/details?id=com.imaginando.drc&hl=en_US&gl=US
 DRC is powerful virtual analog polyphonic synthesizer that recreates the characteristic sound of classic synthesizers like the Roland Jupiter, Yamaha DX7, Moog and many more.
 
